@@ -1,0 +1,19 @@
+{
+ "region": "catalunya",
+ "format": "MGPK",
+ "version": 2,
+ "built_at": "2026-12-06 18:08",
+ "sha256": "26f9319dc725fe1569c14c5cfd4e0c1413f27d2b6f77364597afdaa5c7cf55d9",
+ "size_raw": 21501787,
+ "size_gz": 12058782,
+ "url": "catalunya-local.pack.gz",
+ "bbox": [
+  0.1,
+  40.45,
+  3.4,
+  42.95
+ ],
+ "nodes": 1936773,
+ "own": 0,
+ "source": "OpenStreetMap (ODbL) + DEM 90 m · paquet neutral MG-52"
+}

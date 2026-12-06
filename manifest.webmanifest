@@ -1,0 +1,19 @@
+{
+  "name": "Mapa Gravel (local)",
+  "short_name": "Gravel",
+  "description": "Mapa de gravel que funciona sencer al teu telèfon: les teves sortides, aptitud i rutes calculades al mòbil.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#102017",
+  "theme_color": "#102017",
+  "lang": "ca",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-192-maskable.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
