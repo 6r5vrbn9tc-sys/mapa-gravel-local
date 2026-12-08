@@ -1,7 +1,7 @@
 /* MG-52 · Service worker del Mapa Gravel en MODE LOCAL. Rutes relatives a l'abast (scope) on es publiqui.
    No té res a veure amb el SW del servidor (noms de cau diferents). El paquet de rutes NO passa per aquí:
    es desa a OPFS. Les teselles d'OpenTopoMap no es guarden (només la cau HTTP normal del navegador). */
-const CACHE = "mapa-gravel-local-51.7-2b36939";
+const CACHE = "mapa-gravel-local-51.8-31b28d0";
 const FONT_CACHE = "mapa-gravel-local-fonts-v1";
 const KEEP = new Set([CACHE, FONT_CACHE]);
 const BASE = new URL("./", self.registration.scope).href;
