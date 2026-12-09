@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex" />
+  <title>Política de privacitat · Mapa Gravel</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; background: #f6f3ea; color: #1f2937; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
+    h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; color: #102017; }
+    h2 { font-size: 20px; margin: 28px 0 8px; color: #102017; }
+    .data { color: #4b5563; margin: 0 0 20px; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .resum { background: #fff; border: 1px solid #d9d3c3; border-radius: 14px; padding: 12px 16px; }
+    a { color: #0f766e; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Política de privacitat del Mapa Gravel</h1>
+  <p class="data">Darrera actualització: 9 de desembre de 2026</p>
+
+  <div class="resum">
+    <p><b>En resum:</b> el Mapa Gravel no té comptes d'usuari, no fa servir analítiques ni publicitat i no fa seguiment.
+    Les teves sortides, rutes i configuració es guarden al teu telèfon. Només surten del telèfon les peticions necessàries per
+    mostrar el mapa, per llegir les teves activitats d'Intervals.icu (si hi poses la teva clau) i per sincronitzar amb un servidor
+    privat (si n'hi poses un).</p>
+  </div>
+
+  <h2>1. Qui és el responsable</h2>
+  <p>El Mapa Gravel és una aplicació de mapes per a ciclisme de gravel feta per un desenvolupador particular. Per a qualsevol qüestió sobre
+  privacitat: <b>markfree@me.com</b>.</p>
+
+  <h2>2. Ubicació</h2>
+  <ul>
+    <li>L'app fa servir la ubicació del telèfon <b>només al dispositiu</b>: per situar-te al mapa, orientar el mapa i guiar-te
+      durant la navegació.</li>
+    <li>L'app no envia la teva ubicació a cap servidor propi.</li>
+    <li>A l'app d'iPhone, si segueixes la posició (GPS en mode Nord o Marxa) o navegues una ruta, la ubicació pot continuar
+      arribant amb la pantalla apagada. Serveix perquè la posició i les indicacions continuïn al dia i es fa servir només al telèfon.
+      Amb el GPS en mode Manual, l'app no fa servir la ubicació en segon pla.</li>
+    <li>Pots revocar el permís d'ubicació quan vulguis a Configuració de l'iPhone → Privacitat i seguretat → Localització.</li>
+  </ul>
+
+  <h2>3. Dades que es guarden al teu telèfon</h2>
+  <ul>
+    <li>Les sortides i les seves traces, els colors i valoracions, els trams, les rutes planificades, les alternatives i la
+      configuració es guarden <b>al teu telèfon</b> (emmagatzematge del navegador: IndexedDB i OPFS).</li>
+    <li>El paquet de rutes de Catalunya i les fonts d'aigua van dins l'app o es baixen del lloc web de l'app (GitHub Pages).</li>
+    <li>Pots fer una còpia de seguretat en un fitxer i restaurar-la, i pots esborrar totes les teves dades des de Configuració →
+      «Esborra les meves dades». Si esborres l'app del telèfon, també s'esborren les seves dades.</li>
+  </ul>
+
+  <h2>4. Intervals.icu</h2>
+  <ul>
+    <li>Si hi poses la teva clau d'API d'Intervals.icu, el telèfon es connecta <b>directament</b> a intervals.icu per llegir les
+      teves activitats i traces. La clau es guarda només al telèfon i només s'envia a Intervals.icu.</li>
+    <li>Les dades baixades es guarden al telèfon. L'ús que Intervals.icu fa de les dades es regeix per la seva pròpia política
+      de privacitat.</li>
+  </ul>
+
+  <h2>5. Mapes i altres serveis externs</h2>
+  <p>Per dibuixar el mapa, el telèfon demana les imatges del mapa (teselles) i les lletres a serveis externs. Com en qualsevol
+  connexió a internet, aquests serveis reben la teva <b>adreça IP</b> i la zona del mapa que mires. L'app no els envia el teu
+  nom ni cap identificador propi.</p>
+  <ul>
+    <li><b>OpenTopoMap</b> (opentopomap.org): mapa base per defecte.</li>
+    <li><b>ICGC</b> (geoserveis.icgc.cat): mapes topogràfic i ortofoto, també per a les zones descarregades «sense connexió».</li>
+    <li>Altres mapes base que pots triar: <b>OpenStreetMap</b>, <b>CyclOSM</b>, <b>IGN</b> (ign.es) i <b>Esri</b> (imatges de satèl·lit).</li>
+    <li><b>Google Fonts</b> (fonts.googleapis.com i fonts.gstatic.com): les tipografies de l'app.</li>
+    <li><b>MapLibre</b> (demotiles.maplibre.org): les lletres del mapa de la vista de cruïlla.</li>
+    <li><b>GitHub Pages</b> (github.io): a la versió web, el lloc d'on es baixa l'app, el paquet de rutes i les fonts d'aigua.
+      A l'app d'iPhone aquests fitxers van dins l'app.</li>
+  </ul>
+  <p>L'app no consulta cap servei extern d'elevació, de càlcul de rutes (com OSRM) ni Overpass: les rutes i les alçades es
+  calculen al telèfon amb el paquet de rutes.</p>
+
+  <h2>6. Servidor privat (opcional)</h2>
+  <ul>
+    <li>A Configuració → «4 · El meu servidor» pots escriure l'adreça d'un servidor privat per baixar-ne les sortides amb els
+      seus colors i valoracions. L'app no porta cap servidor configurat de sèrie.</li>
+    <li>Només si hi poses una adreça i sincronitzes (amb el botó o amb la sincronització automàtica), el telèfon es connecta a
+      aquest servidor i en baixa dades. La sincronització només llegeix: l'app no hi envia les teves dades.</li>
+    <li>Com en qualsevol connexió, el servidor rep la teva adreça IP. Pots treure'l amb «Oblida el servidor».</li>
+  </ul>
+
+  <h2>7. El que l'app no fa</h2>
+  <ul>
+    <li>No demana crear cap compte.</li>
+    <li>No té analítiques, ni publicitat, ni seguiment entre apps o webs.</li>
+    <li>No ven ni cedeix dades a tercers.</li>
+  </ul>
+
+  <h2>8. Els teus drets</h2>
+  <p>Les dades de l'app són al teu telèfon i les pots veure, exportar (còpia de seguretat) i esborrar tu mateix. Si tens cap
+  dubte o vols exercir els teus drets d'accés, rectificació, supressió o oposició, escriu a <b>markfree@me.com</b>.</p>
+
+  <h2>9. Canvis</h2>
+  <p>Si aquesta política canvia, publicarem la nova versió en aquesta mateixa pàgina amb la data d'actualització.</p>
+</main>
+</body>
+</html>
