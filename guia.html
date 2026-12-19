@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex" />
+  <title>Com començar · Mapa Gravel</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; background: #f6f3ea; color: #1f2937; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
+    h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; color: #102017; }
+    h2 { font-size: 20px; margin: 28px 0 8px; color: #102017; }
+    .sub { color: #4b5563; margin: 0 0 20px; }
+    ol, ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    .resum { background: #fff; border: 1px solid #d9d3c3; border-radius: 14px; padding: 12px 16px; }
+    .avis { background: #fff7e6; border: 1px solid #f0d9a8; border-radius: 14px; padding: 10px 16px; margin-top: 12px; }
+    .boto { display: block; text-align: center; background: #0f766e; color: #fff; text-decoration: none; font-weight: 600;
+            border-radius: 14px; padding: 14px 16px; margin: 16px 0 0; }
+    a { color: #0f766e; }
+    b.v { color: #15803d; } b.b { color: #1d4ed8; } b.n { color: #111827; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Com començar amb el Mapa Gravel</h1>
+  <p class="sub">Guia ràpida per a amics · 5 minuts</p>
+
+  <div class="resum">
+    <p><b>Què és:</b> un mapa per a gravel que mostra on has anat, et deixa marcar els trams en
+    <b class="v">verd</b> (fàcil), <b class="b">blau</b> (normal) o <b class="n">negre</b> (no apte) i et planifica rutes que
+    eviten els negres. Navega amb el GPS i funciona sense cobertura.</p>
+    <p><b>Privacitat:</b> no hi ha comptes. Tot es queda al teu telèfon.</p>
+  </div>
+  <a class="boto" href="./">Obre el Mapa Gravel</a>
+
+  <h2>1. Instal·la-la al telèfon</h2>
+  <ul>
+    <li><b>iPhone:</b> obre l'enllaç amb <b>Safari</b> → botó <b>Compartir</b> (el quadrat amb la fletxa) →
+      <b>«Afegir a la pantalla d'inici»</b>. Cal iOS 16.4 o més nou.</li>
+    <li><b>Android:</b> obre l'enllaç amb <b>Chrome</b> → menú dels tres punts → <b>«Instal·lar l'app»</b>
+      (o «Afegir a la pantalla d'inici»).</li>
+  </ul>
+  <p>Obre-la sempre des de la icona nova, no des del navegador. Quan et demani la ubicació, digues que sí.</p>
+
+  <h2>2. Descarrega el paquet de rutes</h2>
+  <p>El primer cop surt una pantalla de benvinguda: toca <b>«Comença»</b>. Si l'has tancada, toca el botó <b>Més</b> (⋯),
+    a dalt a la dreta, i després <b>Configuració</b> (l'engranatge).</p>
+  <ol>
+    <li>Apartat <b>1 · Paquet de rutes (Catalunya)</b> → <b>«Descarrega el paquet de rutes»</b>.</li>
+    <li>Són uns 12 MB, un sol cop. <b>Millor amb Wi-Fi.</b></li>
+  </ol>
+  <p>Sense aquest paquet no es poden planificar rutes.</p>
+
+  <h2>3. Porta-hi les teves sortides</h2>
+  <p>Tens dues opcions (pots fer les dues):</p>
+  <ul>
+    <li><b>Fitxers GPX:</b> a Configuració, apartat <b>2 · Importa GPX</b> → <b>«Tria fitxers GPX»</b>. N'hi pots
+      posar molts de cop (Garmin, Strava, Wahoo…).</li>
+    <li><b>Intervals.icu</b> (recomanat, perquè després s'actualitza sol): mira el punt 4.</li>
+  </ul>
+
+  <h2>4. Connecta Intervals.icu</h2>
+  <ol>
+    <li>Si no hi tens compte, fes-te'n un de gratuït a <a href="https://intervals.icu">intervals.icu</a> i connecta-hi el
+      teu rellotge o comptador (Garmin, Wahoo, Suunto, Coros…).</li>
+    <li>A intervals.icu ves a <b>Settings → Developer Settings</b> i copia la <b>API Key</b>.</li>
+    <li>Al Mapa Gravel: Configuració → apartat <b>3 · Intervals.icu</b> → enganxa la clau a <b>«Clau API»</b>.
+      L'<b>Id d'atleta</b> el pots deixar a <b>0</b>.</li>
+    <li>Toca <b>«Prova»</b>: ha de dir «Connectat» amb el teu nom. Després, <b>«Desa»</b> i
+      <b>«Importa / sincronitza des d'Intervals.icu»</b>.</li>
+    <li>Activa <b>«Sincronitza en obrir l'app»</b> i les sortides noves arribaran soles.</li>
+  </ol>
+  <div class="avis">
+    <p><b>Si surt un error «401»</b>, la clau no és bona: torna-la a copiar sencera, sense espais.<br />
+    <b>Strava:</b> les sortides que arriben a Intervals <i>des de Strava</i> no es poden llegir (condicions de Strava).
+    Connecta el rellotge directament a Intervals.</p>
+  </div>
+
+  <h2>5. Abans de sortir: mapa sense connexió</h2>
+  <p>Si aniràs per llocs sense cobertura, a casa i amb Wi-Fi: botó de <b>capes</b> → <b>«Mapa sense connexió…»</b> →
+    centra la zona a la pantalla i <b>«Descarrega la zona visible»</b>.</p>
+
+  <h2>6. Fes-ne una còpia de tant en tant</h2>
+  <p>Configuració → <b>5 · Còpia de seguretat</b>. Desa el fitxer a Fitxers o a iCloud. Si esborres l'app, també
+    s'esborren les dades.</p>
+
+  <h2>Dubtes</h2>
+  <p>Pregunta-ho a en Marc. Política de privacitat: <a href="./privacitat.html">privacitat.html</a>.</p>
+</main>
+</body>
+</html>
